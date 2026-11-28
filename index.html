@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rayan House Tamraght | Maison d'hôtes près d'Agadir</title>
+  <meta name="description" content="Maison d'hôtes de 6 chambres à Tamraght : petit-déjeuner inclus, toit-terrasse, Wi-Fi et parking gratuits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700&family=Young+Serif&display=swap">
+  <link rel="preload" as="image" href="img/toit-terrasse.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#haut">Rayan House</a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a href="#maison">La maison</a></li>
+          <li><a href="#journee">Une journée</a></li>
+          <li><a href="#chambres">Chambres</a></li>
+          <li><a href="#acces">Accès</a></li>
+          <li><a href="#infos">Infos</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--small header-cta" href="#reserver">Réserver</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Menu mobile">
+      <ul class="menu__list">
+        <li><a href="#maison">La maison</a></li>
+        <li><a href="#journee">Une journée</a></li>
+        <li><a href="#chambres">Chambres</a></li>
+        <li><a href="#acces">Accès</a></li>
+        <li><a href="#infos">Infos pratiques</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#reserver">Réserver ma chambre</a>
+    <p class="menu__note">Tamraght, région d'Agadir</p>
+  </div>
+
+  <main id="contenu">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="haut" aria-labelledby="hero-titre">
+      <figure class="hero__media">
+        <img src="img/toit-terrasse.jpg" width="1014" height="768"
+             alt="Le toit-terrasse de Rayan House : poufs en osier, petite table en bois et tapis sous le ciel bleu."
+             fetchpriority="high" decoding="async">
+      </figure>
+      <div class="hero__panel">
+        <h1 id="hero-titre" class="hero__title">Rayan House, votre pause à Tamraght</h1>
+        <p class="hero__lead">Six chambres, un toit-terrasse et le petit-déjeuner inclus, près de la plage d'Imourane.</p>
+        <a class="btn" href="#reserver">Réserver ma chambre</a>
+      </div>
+    </section>
+
+    <!-- ============ LA MAISON ============ -->
+    <section class="maison" id="maison" aria-labelledby="maison-titre">
+      <div class="grid">
+        <div class="maison__texte">
+          <h2 id="maison-titre">Une maison à taille humaine</h2>
+          <p class="intro">À Tamraght, entre Agadir et Taghazout, Rayan House compte six chambres. Le matin, on prend le petit-déjeuner. Ensuite, on part profiter de l'océan. Au retour, on retrouve le calme sur le toit-terrasse.</p>
+          <ul class="maison__atouts">
+            <li>Petit-déjeuner inclus, servi de 8h00 à 10h30</li>
+            <li>Toit-terrasse pour se détendre</li>
+            <li>Wi-Fi et parking gratuits</li>
+          </ul>
+        </div>
+
+        <figure class="maison__photo maison__photo--a">
+          <img src="img/salon.jpg" width="1024" height="767" loading="lazy" decoding="async"
+               alt="La pièce commune : banquette, grande plante, table et chaises en bois sous des suspensions en osier.">
+          <figcaption>La pièce commune</figcaption>
+        </figure>
+        <figure class="maison__photo maison__photo--b">
+          <img src="img/entree.jpg" width="576" height="768" loading="lazy" decoding="async"
+               alt="L'entrée de la maison, encadrée de plantes en pots de terre cuite.">
+          <figcaption>L'entrée</figcaption>
+        </figure>
+        <figure class="maison__photo maison__photo--c">
+          <img src="img/escalier.jpg" width="1024" height="681" loading="lazy" decoding="async"
+               alt="Escalier blanc aux marches de bois, avec deux plantes posées sur le palier.">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ UNE JOURNÉE ============ -->
+    <section class="journee" id="journee" aria-labelledby="journee-titre">
+      <div class="grid">
+        <h2 id="journee-titre" class="journee__titre">Une journée à Rayan House</h2>
+
+        <div class="moment moment--matin">
+          <h3>Le matin, le petit-déjeuner</h3>
+          <p class="moment__heure">8h00 – 10h30</p>
+          <p>Le petit-déjeuner continental est inclus. Pas besoin de se lever tôt : il est servi jusqu'à 10h30.</p>
+        </div>
+        <figure class="moment__photo moment__photo--matin">
+          <img src="img/petit-dejeuner.jpg" width="511" height="768" loading="lazy" decoding="async"
+               alt="Table dressée avec des bols et des assiettes en céramique peinte.">
+        </figure>
+
+        <div class="moment moment--mer">
+          <h3>Ensuite, la plage à pied</h3>
+          <div class="trajet" role="img" aria-label="De Rayan House à la plage d'Imourane : environ 15 minutes à pied.">
+            <span class="trajet__point">Rayan House</span>
+            <svg class="trajet__ligne" viewBox="0 0 200 8" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <line x1="0" y1="4" x2="200" y2="4" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6"/>
+            </svg>
+            <span class="trajet__point">Plage d'Imourane</span>
+            <span class="trajet__duree">environ 15 min à pied</span>
+          </div>
+          <p>Le spot de surf de Devil's Rock est à environ 1,3 km.</p>
+        </div>
+
+        <div class="moment moment--toit">
+          <h3>Au retour, le toit-terrasse</h3>
+          <p>Poufs, tables basses et coussins : le toit est meublé pour s'asseoir dehors et se reposer.</p>
+        </div>
+        <figure class="moment__photo moment__photo--toit">
+          <img src="img/toit-coussins.jpg" width="1024" height="681" loading="lazy" decoding="async"
+               alt="Le toit-terrasse avec des coussins rouges brodés, des poufs blancs et des plantes en pots.">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ CHAMBRES ============ -->
+    <section class="chambres" id="chambres" aria-labelledby="chambres-titre">
+      <div class="grid">
+        <div class="chambres__entete">
+          <h2 id="chambres-titre">Six chambres pour deux</h2>
+          <p>Chaque chambre accueille deux personnes. Toutes sont insonorisées, avec armoire ou penderie, Wi-Fi gratuit et ménage chaque jour.</p>
+        </div>
+
+        <div class="chambres__photos">
+          <figure class="chambres__photo chambres__photo--grande">
+            <img src="img/chambre-grand-lit.jpg" width="1024" height="682" loading="lazy" decoding="async"
+                 alt="Chambre avec un grand lit, linge à motifs verts et coussins brodés.">
+          </figure>
+          <figure class="chambres__photo chambres__photo--petite">
+            <img src="img/chambre-jumeaux.jpg" width="1024" height="739" loading="lazy" decoding="async"
+                 alt="Chambre avec deux lits simples et une tête de lit en planches de bois.">
+          </figure>
+          <p class="chambres__legende">Quelques-unes des chambres.</p>
+        </div>
+
+        <div class="chambres__liste">
+          <table class="rooms">
+            <caption class="sr-only">Les six chambres de Rayan House</caption>
+            <thead>
+              <tr>
+                <th scope="col">Chambre</th>
+                <th scope="col">Couchage</th>
+                <th scope="col">À noter</th>
+                <th scope="col">Prix par nuit</th>
+                <td></td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="rooms__num">1</span> Standard, vue sur la cour</th>
+                <td data-label="Couchage">[À COMPLÉTER]</td>
+                <td data-label="À noter">13 m², salle de bains privée séparée de la chambre</td>
+                <td data-label="Prix par nuit"><span data-prix="1">[À COMPLÉTER]</span></td>
+                <td><button class="lien-choix" type="button" data-chambre="1">Choisir<span class="sr-only"> la chambre 1</span></button></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="rooms__num">2</span> Deluxe</th>
+                <td data-label="Couchage">1 grand lit (queen)</td>
+                <td data-label="À noter">–</td>
+                <td data-label="Prix par nuit"><span data-prix="2">[À COMPLÉTER]</span></td>
+                <td><button class="lien-choix" type="button" data-chambre="2">Choisir<span class="sr-only"> la chambre 2</span></button></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="rooms__num">3</span> Confort</th>
+                <td data-label="Couchage">1 très grand lit ou 2 grands lits simples</td>
+                <td data-label="À noter">–</td>
+                <td data-label="Prix par nuit"><span data-prix="3">[À COMPLÉTER]</span></td>
+                <td><button class="lien-choix" type="button" data-chambre="3">Choisir<span class="sr-only"> la chambre 3</span></button></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="rooms__num">4</span> Basique</th>
+                <td data-label="Couchage">1 très grand lit ou 2 lits simples</td>
+                <td data-label="À noter">–</td>
+                <td data-label="Prix par nuit"><span data-prix="4">[À COMPLÉTER]</span></td>
+                <td><button class="lien-choix" type="button" data-chambre="4">Choisir<span class="sr-only"> la chambre 4</span></button></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="rooms__num">5</span> Confort</th>
+                <td data-label="Couchage">1 très grand lit ou 2 lits simples</td>
+                <td data-label="À noter">–</td>
+                <td data-label="Prix par nuit"><span data-prix="5">[À COMPLÉTER]</span></td>
+                <td><button class="lien-choix" type="button" data-chambre="5">Choisir<span class="sr-only"> la chambre 5</span></button></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="rooms__num">6</span> Confort</th>
+                <td data-label="Couchage">1 très grand lit ou 2 lits simples</td>
+                <td data-label="À noter">–</td>
+                <td data-label="Prix par nuit"><span data-prix="6">[À COMPLÉTER]</span></td>
+                <td><button class="lien-choix" type="button" data-chambre="6">Choisir<span class="sr-only"> la chambre 6</span></button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EMPLACEMENT ============ -->
+    <section class="acces" id="acces" aria-labelledby="acces-titre">
+      <div class="grid">
+        <div class="acces__carte">
+          <iframe title="Carte : Rayan House à Tamraght"
+                  src="https://maps.google.com/maps?q=30.5120618,-9.6758197&amp;z=15&amp;output=embed"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="acces__texte">
+          <h2 id="acces-titre">Où nous trouver</h2>
+          <p class="acces__adresse">Tamraght 80023, région d'Agadir, Maroc<br>Rue : [À COMPLÉTER]</p>
+          <a class="lien" href="https://maps.google.com/maps?cid=12287100164214819965" target="_blank" rel="noopener">Ouvrir dans Google Maps<span class="sr-only"> (nouvel onglet)</span></a>
+
+          <dl class="distances">
+            <div><dt>Plage d'Imourane</dt><dd>environ 15 min à pied</dd></div>
+            <div><dt>Spot de surf Devil's Rock</dt><dd>environ 1,3 km</dd></div>
+            <div><dt>Musée de l'Arganier (Targant)</dt><dd>environ 5,4 km</dd></div>
+            <div><dt>Marina d'Agadir</dt><dd>15 à 17 min en voiture</dd></div>
+            <div><dt>Aéroport Agadir Al Massira</dt><dd>[À COMPLÉTER]</dd></div>
+          </dl>
+
+          <h3 class="acces__sous-titre">Pour manger, à pied</h3>
+          <p class="acces__restos">Machi Mouchkil (4 min), Daydream (8 min), Tifawin (10 min), Timam Du Chef (11 min), Merlan (11 min).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INFOS PRATIQUES ============ -->
+    <section class="infos" id="infos" aria-labelledby="infos-titre">
+      <div class="grid">
+        <h2 id="infos-titre" class="infos__titre">Infos pratiques</h2>
+        <dl class="infos__liste">
+          <div><dt>Arrivée</dt><dd>de 14h30 à 22h00</dd></div>
+          <div><dt>Départ</dt><dd>avant 12h00</dd></div>
+          <div><dt>Réception</dt><dd>de 8h00 à 19h00</dd></div>
+          <div><dt>Arrivée après 21h00</dt><dd>prévenez-nous à l'avance</dd></div>
+          <div><dt>Paiement</dt><dd>espèces uniquement</dd></div>
+          <div><dt>À l'arrivée</dt><dd>une pièce d'identité et un dépôt (carte ou espèces) peuvent être demandés</dd></div>
+          <div><dt>Âge minimum</dt><dd>18 ans pour l'enregistrement</dd></div>
+          <div><dt>Taxe de séjour</dt><dd>environ 1,01 à 1,02 € par personne et par nuit, gratuite pour les moins de 12 ans</dd></div>
+          <div><dt>Personne en plus</dt><dd>un supplément peut s'appliquer</dd></div>
+          <div><dt>Animaux</dt><dd>non admis</dd></div>
+          <div><dt>Accessibilité</dt><dd>pas d'ascenseur, non accessible en fauteuil roulant</dd></div>
+          <div><dt>Sur place</dt><dd>Wi-Fi gratuit, parking gratuit non couvert, ménage quotidien</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ RÉSERVATION ============ -->
+    <section class="reserver" id="reserver" aria-labelledby="reserver-titre">
+      <div class="reserver__bandeau">
+        <div class="grid">
+          <h2 id="reserver-titre">Réservez directement chez nous</h2>
+        </div>
+      </div>
+
+      <div class="grid reserver__corps">
+        <div class="reserver__aide">
+          <p class="intro">Choisissez vos dates, la chambre et laissez vos coordonnées. Nous vous répondons pour confirmer la réservation.</p>
+          <p>Le paiement se fait en espèces sur place.</p>
+        </div>
+
+        <form class="resa" id="resa" novalidate>
+          <div class="resa__bloc">
+            <label class="resa__label" for="f-chambre">Chambre</label>
+            <select id="f-chambre" name="chambre">
+              <option value="">Peu importe, selon les disponibilités</option>
+              <option value="1">Chambre 1 · Standard, vue sur la cour</option>
+              <option value="2">Chambre 2 · Deluxe</option>
+              <option value="3">Chambre 3 · Confort</option>
+              <option value="4">Chambre 4 · Basique</option>
+              <option value="5">Chambre 5 · Confort</option>
+              <option value="6">Chambre 6 · Confort</option>
+            </select>
+          </div>
+
+          <fieldset class="resa__bloc resa__dates">
+            <legend class="resa__label">Dates du séjour</legend>
+            <p class="resa__consigne" id="cal-consigne">Choisissez le jour d'arrivée, puis le jour de départ.</p>
+            <div class="cal" id="calendrier" aria-describedby="cal-consigne">
+              <noscript><p>Le calendrier a besoin de JavaScript. Indiquez vos dates dans le message.</p></noscript>
+            </div>
+            <p class="cal__legende"><span class="cal__cle cal__cle--pris">12</span> complet</p>
+            <input type="hidden" name="arrivee" id="f-arrivee">
+            <input type="hidden" name="depart" id="f-depart">
+            <p class="resa__resume" id="resume-dates" aria-live="polite">Aucune date choisie.</p>
+            <p class="resa__erreur" id="err-dates" hidden>Choisissez une date d'arrivée et une date de départ.</p>
+          </fieldset>
+
+          <div class="resa__bloc">
+            <label class="resa__label" for="f-personnes">Personnes</label>
+            <select id="f-personnes" name="personnes">
+              <option value="2">2 personnes</option>
+              <option value="1">1 personne</option>
+            </select>
+            <p class="resa__note">Deux personnes au maximum par chambre.</p>
+          </div>
+
+          <div class="resa__duo">
+            <div class="resa__bloc">
+              <label class="resa__label" for="f-nom">Prénom et nom</label>
+              <input id="f-nom" name="nom" type="text" autocomplete="name" required>
+              <p class="resa__erreur" id="err-nom" hidden>Indiquez votre nom.</p>
+            </div>
+            <div class="resa__bloc">
+              <label class="resa__label" for="f-tel">Téléphone ou WhatsApp</label>
+              <input id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required>
+              <p class="resa__erreur" id="err-tel" hidden>Indiquez un numéro pour vous joindre.</p>
+            </div>
+          </div>
+
+          <div class="resa__duo">
+            <div class="resa__bloc">
+              <label class="resa__label" for="f-email">E-mail <span class="resa__facultatif">(facultatif)</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email">
+              <p class="resa__erreur" id="err-email" hidden>Cette adresse e-mail semble incomplète.</p>
+            </div>
+            <div class="resa__bloc">
+              <label class="resa__label" for="f-heure">Heure d'arrivée prévue</label>
+              <select id="f-heure" name="heure">
+                <option value="">Je ne sais pas encore</option>
+                <option>Entre 14h30 et 18h00</option>
+                <option>Entre 18h00 et 21h00</option>
+                <option>Entre 21h00 et 22h00</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="resa__bloc">
+            <label class="resa__label" for="f-message">Message <span class="resa__facultatif">(facultatif)</span></label>
+            <textarea id="f-message" name="message" rows="3"></textarea>
+          </div>
+
+          <div class="resa__bloc resa__accord">
+            <input id="f-accord" name="accord" type="checkbox" required>
+            <label for="f-accord">J'ai lu les infos pratiques : paiement en espèces, 18 ans minimum pour l'enregistrement.</label>
+            <p class="resa__erreur" id="err-accord" hidden>Cochez cette case pour continuer.</p>
+          </div>
+
+          <div class="resa__total" id="resa-total" aria-live="polite"></div>
+
+          <button class="btn resa__envoi" type="submit">Envoyer ma demande</button>
+          <p class="resa__statut" id="resa-statut" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIED DE PAGE ============ -->
+  <footer class="pied" id="pied">
+    <div class="grid">
+      <p class="pied__nom">Rayan House</p>
+
+      <div class="pied__col">
+        <h2 class="pied__titre">Adresse</h2>
+        <p>Tamraght 80023<br>Région d'Agadir, Maroc<br>Rue : [À COMPLÉTER]</p>
+      </div>
+
+      <div class="pied__col">
+        <h2 class="pied__titre">Contact</h2>
+        <p>Téléphone / WhatsApp : [À COMPLÉTER]<br>E-mail : [À COMPLÉTER]<br>Réseaux sociaux : [À COMPLÉTER]</p>
+      </div>
+
+      <nav class="pied__col" aria-label="Plan de la page">
+        <h2 class="pied__titre">Sur cette page</h2>
+        <ul>
+          <li><a href="#maison">La maison</a></li>
+          <li><a href="#chambres">Chambres</a></li>
+          <li><a href="#acces">Accès</a></li>
+          <li><a href="#infos">Infos pratiques</a></li>
+        </ul>
+      </nav>
+
+      <div class="pied__col pied__cta">
+        <a class="btn" href="#reserver">Réserver ma chambre</a>
+      </div>
+
+      <p class="pied__bas">© 2026 Rayan House · Tamraght, Maroc</p>
+    </div>
+  </footer>
+
+  <script src="data.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
